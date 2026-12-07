@@ -1,5 +1,5 @@
-title: Archventure
-description: A blog about Linux, but mainly Arch.
+title: Blog
+description: A blog focussed on Linux. I occasionally could write about more stuff.
 baseurl: /blog
 url: https://georgek-dev.github.io
 permalink: /:year/:month/:day/:title/
